@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: OpenRouterDemo
+  ai:
+    openai:
+      base-url: https://openrouter.ai/api/v1
+      chat:
+        api-key: ${OPENROUTER_API_KEY}
+        model: deepseek/deepseek-v4-flash
+#        model: z-ai/glm-5.2
+#        model: xiaomi/mimo-v2.5
+#        model: openrouter/auto
+#        model: openrouter/free
+logging:
+  level:
+    org:
+      springframework:
+        ai:
+          chat:
+            client:
+              advisor: DEBUG
